@@ -1,5 +1,7 @@
 # Party Buff Filter
 
+A TERA Toolbox mod for Classic TERA.
+
 Cleans up the party window: you choose which buffs are shown. Priest and Mystic buffs and debuffs always stay visible. The mod starts off, type `pbf on` once.
 
 ## Commands
