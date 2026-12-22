@@ -1,0 +1,13 @@
+{
+    "files": {
+        "README.md": "a6a9c66a20d59ae79e24eff20f895c795b158e09ff476c35818ac3b562123a08",
+        "abnormalities.json": "e09a37dd4c138a8329f6a2a0277e108b42708466a67b91514cd733f2398516b9",
+        "categories.json": "0a8d1419f32886b05bd98987e2a258dd4cf6456f863f0f9c9f9e18fa65c878bf",
+        "charms.json": "7847721c56e3d6754a79be53357e3f87d6ade95693764ed7fa7c2ea94747b0c2",
+        "index.js": "393fe54bdcdb8d0e36a627e48695fe64a299565c9d04faa94e617075eca065ba",
+        "login-buffs.js": "748b9ba69695a7595447e845c34a70126f52363066878d3cdda5b7b16786cd56",
+        "module.json": "b1e6aa1f75891862970486587f8679a26d3b24fb7302d8baa0fac301fa4b8040",
+        "presets.js": "dc2f0e11596de3cdbc495503f4ee3a95c6179083fbc4ba548b0189764f5e2497",
+        "settings_migrator.js": "3823323759c2985a9eb52b17e81359aae3774d49fa7f0917af340b775e49ad7d"
+    }
+}

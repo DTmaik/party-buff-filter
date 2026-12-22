@@ -1,6 +1,5 @@
 "use strict";
-
-// Buff (abnormality) ids per class skill / item group, collected from the game data.
+// Buff ids per class skill / item group.
 
 const LOGIN_BUFFS = require("./login-buffs");
 let CATEGORIES = { "consumables": [], "brooch": [] };

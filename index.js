@@ -1,25 +1,6 @@
 "use strict";
-
-// Party Buff Filter (Patch 31)
-// ------------------------------
-// The party window gets its buff icons from S_PARTY_MEMBER_ABNORMAL_ADD / _REFRESH
-// (serverId + playerId + abnormality id) and from S_PARTY_MEMBER_BUFF_UPDATE (a full list of
-// one member's buffs and charms, e.g. right after joining). This mod drops the ones you don't want,
-// so the rows only show e.g. Priest + Mystic buffs. Purely client-side display:
-// your own buff bar (S_ABNORMALITY_BEGIN) and the actual buffs are not touched.
-//
-// Hidden buffs are remembered, so when you change the filter they are put back
-// with their remaining duration (and newly hidden ones are removed right away).
-//
-// Model: Priest + Mystic buffs and debuffs are always shown. Every other buff belongs to
-// one numbered preset (login buffs, consumables, brooch, charms, Kaia, class bursts,
-// everything else); a preset that is ON is shown, OFF is hidden.
-//
-// Party members standing near you also get their buffs/charms sent as normal player
-// packets (S_ABNORMALITY_BEGIN / _REFRESH, S_ADD_CHARM_STATUS with their gameId), e.g. at a
-// dungeon entrance or a campfire. Those are filtered the same way. A player's gameId is
-// matched to a party member through S_SPAWN_USER; your own character is never spawned that
-// way, so your own buff bar is never touched.
+// Party Buff Filter: choose which buffs are shown in the party window.
+// Only the display changes, your own buff bar and the real buffs are not touched.
 
 const fs = require("fs");
 const path = require("path");
@@ -37,7 +18,6 @@ const PRESET_NUM = Object.fromEntries(PRESETS.map((p, i) => [p.key, i + 1]));
 
 let ABNORMALS = {};
 try {
-	// { "id": ["Name", isBuff (1/0)] } from the game's client data
 	ABNORMALS = require("./abnormalities.json");
 } catch (e) {
 	ABNORMALS = {};
@@ -45,7 +25,6 @@ try {
 
 let CHARMS = {};
 try {
-	// { "id": "Name" } charm names from the game's client data
 	CHARMS = require("./charms.json");
 } catch (e) {
 	CHARMS = {};
@@ -61,9 +40,7 @@ module.exports = function PartyBuffFilter(mod) {
 	const tracked = new Map();
 	// memberKey -> Map(charmId -> { ev, at, hidden, enabled }) - charms use their own packets
 	const charms = new Map();
-	// memberKey -> name (from S_PARTY_MEMBER_LIST)
 	const memberNames = new Map();
-	// gameId (string) -> memberKey for players spawned near you (S_SPAWN_USER)
 	const spawned = new Map();
 	// gameId -> Map(abnormalId -> { ev, at, hidden }) - buffs of nearby party members (player packets)
 	const entityBuffs = new Map();
@@ -388,8 +365,6 @@ module.exports = function PartyBuffFilter(mod) {
 		sweepTimer = mod.setTimeout(runSweep, delay);
 	}
 
-	// Learn party members from any packet that carries serverId/playerId (needed after a
-	// reload, when S_PARTY_MEMBER_LIST was already sent).
 	function seeMember(serverId, playerId, name) {
 		const k = key(serverId, playerId);
 		const known = memberNames.has(k);

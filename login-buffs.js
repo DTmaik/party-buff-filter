@@ -1,9 +1,5 @@
 "use strict";
-
-// Login / account-wide buffs that only clutter the party window (Vanguard perks, Elite perks,
-// XP / reputation / gold boosts, Nexus Call), collected from the game data by name.
-// The server sends these once when someone joins or logs in, so besides dropping them the mod
-// also actively removes them from every party row ("pbf login" toggles this).
+// Account-wide buffs (Vanguard, Elite, XP / reputation / gold boosts).
 
 module.exports = [
 	2000001, // 30% Quester's Gold Boost (1 Hour)

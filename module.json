@@ -1,14 +1,19 @@
 {
     "name": "party-buff-filter",
-    "author": "kamui",
-    "description": "Party window shows only the buffs you want (e.g. Priest + Mystic), everything else is hidden. Debuffs stay visible.",
-    "version": "1.0.0",
+    "author": "DTmaik",
+    "description": "Choose which buffs are shown in the party window. Priest and Mystic buffs and debuffs always stay visible.",
+    "version": "1.0.1",
     "options": {
-        "niceName": "Party Buff Filter",
+        "cliName": "Party Buff Filter",
+        "guiName": "Party Buff Filter",
         "settingsVersion": 4,
         "settingsFile": "config.json",
         "settingsMigrator": "settings_migrator.js",
         "reloadable": true
     },
-    "disableAutoUpdate": true
+    "servers": [
+        "https://raw.githubusercontent.com/DTmaik/party-buff-filter/main/"
+    ],
+    "supportUrl": "https://github.com/DTmaik/party-buff-filter/issues",
+    "disableAutoUpdate": false
 }
