@@ -15,7 +15,8 @@ const DefaultSettings = {
 	},
 	"whitelist": [], // single buff ids that are always shown ("pbf show <id>")
 	"blacklist": [], // single buff ids that are always hidden ("pbf hide <id>")
-	"hideDebuffs": false // true = debuffs are hidden too
+	"hideDebuffs": false, // true = debuffs are hidden too
+	"hideOwnLogin": false // true = your own login buffs are hidden in your buff bar ("pbf own")
 };
 
 const defaults = () => JSON.parse(JSON.stringify(DefaultSettings));

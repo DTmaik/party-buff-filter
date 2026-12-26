@@ -1,13 +1,13 @@
 {
     "files": {
-        "README.md": "5b8dfbeb44bc0d33030e9a132cbd0903cad724bdce101054fd6bd850de811219",
+        "README.md": "bd8271bc82134a16a8cbd4e9438c314c5ff7e5bad7008c2ab9390463dd41dcb2",
         "abnormalities.json": "e09a37dd4c138a8329f6a2a0277e108b42708466a67b91514cd733f2398516b9",
         "categories.json": "0a8d1419f32886b05bd98987e2a258dd4cf6456f863f0f9c9f9e18fa65c878bf",
         "charms.json": "7847721c56e3d6754a79be53357e3f87d6ade95693764ed7fa7c2ea94747b0c2",
-        "index.js": "393fe54bdcdb8d0e36a627e48695fe64a299565c9d04faa94e617075eca065ba",
+        "index.js": "1d54e8fa863490030ccbf9f84463e003cf126e5e29e9ccd8a66818e3376151cc",
         "login-buffs.js": "748b9ba69695a7595447e845c34a70126f52363066878d3cdda5b7b16786cd56",
-        "module.json": "b1e6aa1f75891862970486587f8679a26d3b24fb7302d8baa0fac301fa4b8040",
-        "presets.js": "dc2f0e11596de3cdbc495503f4ee3a95c6179083fbc4ba548b0189764f5e2497",
-        "settings_migrator.js": "3823323759c2985a9eb52b17e81359aae3774d49fa7f0917af340b775e49ad7d"
+        "module.json": "8d47351c49e3537ef5cb699328cf780c7f53ba8b200ee5a3aef2edcde050d819",
+        "presets.js": "4d0c007fce1bdd388dd4b37618c40df76b3beaba7d21ee8f0874c16849c3c894",
+        "settings_migrator.js": "e8b2f74b415bf13d8467685bd3f74270b0aea8694a9a40e1dc893ad0d8b9fcbc"
     }
 }

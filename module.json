@@ -2,7 +2,7 @@
     "name": "party-buff-filter",
     "author": "DTmaik",
     "description": "Choose which buffs are shown in the party window. Priest and Mystic buffs and debuffs always stay visible.",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "options": {
         "cliName": "Party Buff Filter",
         "guiName": "Party Buff Filter",

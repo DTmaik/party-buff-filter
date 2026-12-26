@@ -2,11 +2,8 @@
 // Buff ids per class skill / item group.
 
 const LOGIN_BUFFS = require("./login-buffs");
-let CATEGORIES = { "consumables": [], "brooch": [] };
-try {
-	// Buffs applied by usable items (scrolls, potions, food, ...) and by brooches
-	CATEGORIES = require("./categories.json");
-} catch (e) { /* keep empty */ }
+// Buffs applied by usable items (scrolls, potions, food, ...) and by brooches
+const CATEGORIES = require("./categories.json");
 
 // Always shown while the mod is on (so Priests/Mystics can see who still has their buffs).
 const BASE = {
@@ -69,8 +66,7 @@ const PRESETS = [
 	{
 		"key": "charms",
 		"name": "Charms",
-		"default": true,
-		"charms": true
+		"default": true // their ids are in charms.json
 	},
 	{
 		"key": "kaia",
@@ -98,8 +94,7 @@ const PRESETS = [
 	{
 		"key": "other",
 		"name": "Everything else (all other buffs)",
-		"default": true,
-		"other": true
+		"default": true
 	}
 ];
 
